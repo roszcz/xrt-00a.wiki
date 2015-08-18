@@ -7,3 +7,5 @@ Arbitrary shape (OE - optical element) in xrt is defined at `raycing.oes` (line 
             locState[locState == 0] = 3
 
 so the actual shape is defined by a matplotlib.path module
+
+This shape is a list of (x,y) points, and we need to define a object in z direction as well, this possibly can be solved by declaring some `local_n()` method
